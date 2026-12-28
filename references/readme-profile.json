@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 072｜Bright Color Journal: abstracts the most recognisable outline, structure and pose of a photo into a centred, balanced minimal composition of simple geometric shapes, flat colour blocks and fine lines, layered as frosted-glass panes where some areas stay sharp, some are softly blurred and some overlap translucently (never one even blur), a cream or matched pale ground with wide whitespace, colours from the photo brightened and purified into clear blue, lake teal, fresh green, bright yellow, coral, peach and lilac, and an optional short English title, number or year in restrained modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-072 or asks for frosted-glass, glassmorphism-style abstract, soft-focus geometric or bright minimal poster art from a photo.",
-  "short_description": "明亮色彩志：把照片提炼成居中、分区柔焦的雾面玻璃几何抽象，配明亮治愈色",
+  "short_description": "清亮淡彩色块·局部柔焦·磨砂玻璃窗：把照片提炼成居中、分区柔焦的雾面玻璃几何抽象，配明亮治愈色",
   "zh-CN": {
-    "name": "明亮色彩志",
+    "name": "清亮淡彩色块·局部柔焦·磨砂玻璃窗",
+    "old_name": "明亮色彩志",
+    "open": "黑底、浓绿这些重颜色，进了画大多化成米白雾气。有的边留得清清楚楚，有的边往外一晕，就成了淡彩。",
+    "points": [
+      {
+        "title": "字和雾唱反调",
+        "text": "戴眼镜的诗人那张，人侧头看着镜头，相机浮在左下角。西装下截和相机晕成雾，头顶大字和右栏日期却又细又直。利落的细字从三面撑出边界，雾漫过竖线，画面也不像拍糊了。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "细圆弧把视线兜回来",
+        "text": "紫拱门百合那张，网点花换成了磨砂半透明花瓣。瓣尖糊进米白底，花心还留着深紫。视线先落在花心，顺着瓣影往外散，撞上细圆弧又绕回来。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「区域差异」，管哪里清楚、哪里发虚。写词别光提磨砂，得说清哪块留实边、哪块晕进底色。再补条细圆弧，色块就立住了。",
+    "trick_prompt": "米白底极简海报，主体化作半透明磨砂色块，局部留实边，其余分区域柔焦晕入底色；配色提亮提纯，穿插细直线与圆弧。",
+    "when": "轮廓利落的照片：深底花草特写、浓色旧海报，或戴眼镜拿道具的半身人像。",
     "tagline": "把照片抽象成一组明亮的雾面玻璃几何，有的清晰，有的朦胧。",
     "look": "主体最好认的轮廓、结构和姿态被概括成简单的几何形、平面色块和细线，居中摆放、左右平衡，仍能一眼看出来自上面那张照片。整块画面像几层磨砂玻璃叠在一起：有的局部清楚，有的柔焦，有的半透明透叠，不是整张均匀模糊；偶尔加几条横线、竖线或圆环增加秩序。颜色从照片取色后提亮、去灰，变成清澈蓝、湖水青、嫩绿、明黄、珊瑚橙、桃粉、淡紫，铺在米白或浅色底上，留白很多。可以加一个简洁的英文标题、编号或年份，字体现代克制。",
     "traits": ["半透明磨砂视窗", "区域差异化模糊", "极简几何", "清晰轮廓", "明艳治愈色", "现代排版"],
