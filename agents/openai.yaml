@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-072"
   short_description: "清亮淡彩色块·局部柔焦·磨砂玻璃窗：把照片提炼成居中、分区柔焦的雾面玻璃几何抽象，配明亮治愈色"
-  default_prompt: "Use $xxd-panel-072 to turn my photo into Bright Color Journal artwork."
+  default_prompt: "Use $xxd-panel-072 to turn my photo into Clear Pastel Blocks artwork."
 
 policy:
   allow_implicit_invocation: true

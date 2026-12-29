@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 072｜Bright Color Journal: abstracts the most recognisable outline, structure and pose of a photo into a centred, balanced minimal composition of simple geometric shapes, flat colour blocks and fine lines, layered as frosted-glass panes where some areas stay sharp, some are softly blurred and some overlap translucently (never one even blur), a cream or matched pale ground with wide whitespace, colours from the photo brightened and purified into clear blue, lake teal, fresh green, bright yellow, coral, peach and lilac, and an optional short English title, number or year in restrained modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-072 or asks for frosted-glass, glassmorphism-style abstract, soft-focus geometric or bright minimal poster art from a photo.",
+  "skill_description": "XXD Panel 072｜Clear Pastel Blocks · Selective Soft Focus · Frosted Window: abstracts the most recognisable outline, structure and pose of a photo into a centred, balanced minimal composition of simple geometric shapes, flat colour blocks and fine lines, layered as frosted-glass panes where some areas stay sharp, some are softly blurred and some overlap translucently (never one even blur), a cream or matched pale ground with wide whitespace, colours from the photo brightened and purified into clear blue, lake teal, fresh green, bright yellow, coral, peach and lilac, and an optional short English title, number or year in restrained modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-072 or asks for frosted-glass, glassmorphism-style abstract, soft-focus geometric or bright minimal poster art from a photo. Formerly Bright Color Journal.",
   "short_description": "清亮淡彩色块·局部柔焦·磨砂玻璃窗：把照片提炼成居中、分区柔焦的雾面玻璃几何抽象，配明亮治愈色",
   "zh-CN": {
     "name": "清亮淡彩色块·局部柔焦·磨砂玻璃窗",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Bright Color Journal",
+    "name": "Clear Pastel Blocks · Selective Soft Focus · Frosted Window",
+    "old_name": "Bright Color Journal",
+    "open": "Heavy darks like black grounds and deep greens mostly melt into ivory mist here. Some edges stay crisp, while others soften outward into pale pastels.",
+    "points": [
+      {
+        "title": "Crisp type against the mist",
+        "text": "In the one with the poet in glasses, the person tilts their head to look into the lens, with a camera floating in the bottom-left corner. The lower part of the suit and the camera blur into mist, yet the lettering in the large title at the top and the date column on the right stays thin and upright. Crisp, fine type frames the layout on three sides. Even where the mist drifts past the vertical line, the picture never looks accidentally out of focus.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "A thin arc loops the eye back",
+        "text": "In the lily with the purple arch, the halftone flower gives way to frosted, translucent petals. Their tips blur into the ivory ground, while the centre keeps its deep purple. Your eye lands on the centre first, drifts outward along the petal shadows, hits the thin circular arc, and loops right back in.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "The prompt leans on the phrase “region-specific” to separate sharp areas from hazy ones. When you write your own, don't just say frosted glass: spell out which parts keep crisp edges and which blur into the background with selective soft focus. Add a thin circular arc, and the colour blocks hold together.",
+    "trick_prompt": "Minimalist poster on an ivory background, the subject transformed into translucent frosted colour blocks. Keep crisp edges in selected areas, while the rest dissolves into the background with region-specific selective soft focus. Brightened, purified colours, crossed by fine straight lines and thin circular arcs.",
+    "when": "Photos with clean outlines: close-ups of flowers or plants on dark grounds, deeply coloured vintage posters, or waist-up portraits of someone in glasses holding a prop.",
     "tagline": "Abstracts your photo into bright frosted-glass geometry, sharp in some places and hazy in others.",
     "look": "The subject's most recognisable outline, structure and pose are reduced to simple geometric shapes, flat colour blocks and fine lines, centred and balanced, and still clearly from the photo above. The whole design looks like several layers of frosted glass: some areas stay crisp, some are softly blurred and some overlap translucently, never one even blur, with an occasional horizontal or vertical line or ring adding order. Colours are taken from the photo, then brightened and cleared into clean blue, lake teal, fresh green, bright yellow, coral, peach and lilac on a cream or pale ground with lots of empty space. A short English title, number or year can be added in restrained modern type.",
     "traits": ["Translucent frosted panes", "Zoned blur", "Minimal geometry", "Clear outline", "Bright soothing colour", "Modern typography"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "明るい色彩手帳",
-    "tagline": "写真を、くっきりした所とかすんだ所がある明るいすりガラスの幾何学に抽象化します。",
+    "name": "淡く澄んだ色面・部分ソフトフォーカス・すりガラス窓",
+    "old_name": "明るい色彩手帳",
+    "open": "黒背景や濃い緑のような重い色も、この画風にするとほとんどがアイボリーの霧に溶けていきます。輪郭をくっきり残した縁と、外へふわりとにじむ縁が混ざって、淡い彩りに変わります。",
+    "points": [
+      {
+        "title": "霧に逆らう細い文字",
+        "text": "眼鏡の詩人の1枚では、詩人が首を傾けてレンズを見ていて、左下にカメラが浮かんでいます。スーツの下の方とカメラは霧のように溶けているのに、頭上の大きな文字と右欄の日付は細くまっすぐです。シャープな細い文字が3方向から境界を支えているおかげで、霧が縦線を越えてにじんでも、ピンボケした写真には見えません。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "細い円弧が視線を戻す",
+        "text": "紫のアーチとユリの1枚では、網点の花がすりガラスのような半透明の花びらに変わりました。花びらの先はアイボリーの背景にぼけて溶け込み、花の中心には濃い紫が残っています。視線はまずそこに落ちて、花びらの影に沿って外へ広がり、細い円弧に当たってまた戻ってきます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "プロンプトには「領域差」という言葉があり、どこをくっきり見せてどこにソフトフォーカスをかけるかを決めます。すりガラスと書くだけでは足りません。どこに明確な輪郭を残し、どこを背景に溶かすかまで書き分けてみてください。さらに細い円弧を1本足すと、色面がすっと引き締まります。",
+    "trick_prompt": "アイボリー背景のミニマルなポスター。主体をすりガラス調の半透明な色面に置き換え、一部は輪郭をくっきり残し、残りは領域ごとに差をつけたソフトフォーカスで背景に溶け込ませる。配色は明るく純度を上げ、細い直線と円弧を織り交ぜる。",
+    "when": "輪郭がくっきりした写真：濃い背景の草花のクローズアップ、濃い色の古いポスター、眼鏡をかけて小道具を持った上半身のポートレート。",
+    "tagline": "写真を、くっきりした部分とかすんだ部分が混ざる明るいすりガラスの幾何学図形に抽象化します。",
     "look": "主役のいちばんわかりやすい輪郭、構造、姿勢を、簡単な幾何学形、平らな色面、細い線にまとめ、中央に左右の釣り合いよく置きます。それでも上の写真から来たものだとすぐわかります。画面全体はすりガラスを何枚か重ねたようで、くっきりした部分、柔らかくぼけた部分、半透明に重なる部分があり、全体が均一にぼけることはありません。ときどき横線、縦線、円環が秩序を加えます。色は写真から取って明るく澄ませ、澄んだ青、湖の青緑、若草色、明るい黄、コーラル、ピーチ、淡い紫にし、生成りや淡い色の地に余白を広くとります。短い英語のタイトル、番号、年号を、控えめな現代的書体で添えることもできます。",
-    "traits": ["半透明のすりガラス", "部分ごとのぼかし", "ミニマルな幾何学", "はっきりした輪郭", "明るく癒やしの色", "現代的な文字組み"],
+    "traits": ["半透明のすりガラス窓", "領域ごとに差をつけたソフトフォーカス", "ミニマルな幾何学図形", "くっきりした輪郭", "明るく鮮やかな癒やしの配色", "モダンなタイポグラフィ"],
     "good": [
       "輪郭と構造がはっきりした主役：建物、椅子、花瓶、一本だけ立つ木",
       "形の簡潔な自然：日の出、水平線、一輪の花、山",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "밝은 색채 저널",
-    "tagline": "사진을 어떤 곳은 선명하고 어떤 곳은 흐릿한 밝은 반투명 유리 기하로 추상화합니다.",
+    "name": "맑고 연한 색면 · 부분 소프트 포커스 · 젖빛 유리창",
+    "old_name": "밝은 색채 저널",
+    "open": "검은 바탕이나 진한 초록 같은 무거운 색도 그림으로 들어오면 대부분 아이보리빛 안개로 풀려요. 어떤 가장자리는 또렷하게 남고, 어떤 가장자리는 바깥으로 쓱 번지면서 그대로 담채가 돼요.",
+    "points": [
+      {
+        "title": "서로 반대로 가는 글자와 안개",
+        "text": "안경 쓴 시인이 나온 그림에서는 인물이 고개를 기울여 정면을 보고, 왼쪽 아래에는 카메라가 떠 있어요. 정장 아랫부분과 카메라는 안개처럼 번졌는데, 머리 위 큰 글자와 오른쪽 칸의 날짜는 가늘고 반듯해요. 깔끔한 가는 글자가 세 면에서 경계를 잡아 주니까, 안개가 세로선 너머로 번져도 그림이 초점 나간 것처럼 보이지 않아요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "시선을 되돌리는 가는 원호",
+        "text": "보라색 아치와 백합이 나온 그림에서는 망점 꽃이 젖빛 반투명 꽃잎으로 바뀌었어요. 꽃잎 끝은 아이보리 바탕에 흐릿하게 녹아들고, 꽃 가운데에는 진한 보라색이 남아 있어요. 시선이 먼저 꽃 가운데에 닿았다가 꽃잎의 옅은 음영을 따라 바깥으로 퍼지고, 가는 원호에 부딪혀 다시 돌아와요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "프롬프트에는 '영역 차이'라는 말이 있어요. 어디는 또렷하게 남기고 어디는 흐리게 풀지 정하는 말이에요. 젖빛 질감만 적지 말고, 어디는 가장자리를 선명하게 남기고 어디는 바탕색에 번지게 할지 꼭 나눠 적어 보세요. 여기에 가는 원호 하나를 보태면 색면이 흐트러지지 않고 딱 잡혀요.",
+    "trick_prompt": "아이보리 바탕의 미니멀 포스터, 피사체를 반투명 젖빛 색면으로 재구성함. 일부는 가장자리를 또렷하게 남기고 나머지는 영역별 소프트 포커스로 바탕색에 번지게 처리함. 색상은 밝기와 채도를 높이고 가는 직선과 원호를 사이사이에 배치함.",
+    "when": "윤곽이 깔끔한 사진: 어두운 바탕의 꽃과 풀 클로즈업, 색이 진한 옛 포스터, 또는 안경을 쓰고 소품을 든 상반신 인물 사진.",
+    "tagline": "사진을 밝은 젖빛 유리 도형들로 추상화해, 어떤 곳은 또렷하고 어떤 곳은 흐릿하게 표현합니다.",
     "look": "주인공의 가장 알아보기 쉬운 윤곽, 구조, 자세를 단순한 기하 도형, 평면 색면, 가는 선으로 줄여 가운데에 균형 있게 놓습니다. 그래도 위의 사진에서 왔다는 것을 바로 알 수 있습니다. 화면 전체는 반투명 유리 여러 겹을 겹친 것처럼, 선명한 부분과 부드럽게 흐려진 부분, 반투명하게 겹친 부분이 섞여 있고 전체가 고르게 흐려지지는 않습니다. 가끔 가로선, 세로선, 원형 고리가 질서를 더합니다. 색은 사진에서 가져와 밝히고 탁기를 걷어 맑은 파랑, 호수 청록, 연두, 밝은 노랑, 코랄, 피치, 연보라로 바꾸고, 미색이나 연한 바탕에 여백을 넓게 둡니다. 짧은 영어 제목, 번호, 연도를 절제된 현대 서체로 넣을 수 있습니다.",
-    "traits": ["반투명 프로스트 창", "구역별 블러", "미니멀 기하", "선명한 윤곽", "밝고 편안한 색", "현대적 타이포그래피"],
+    "traits": ["반투명 젖빛 유리창", "영역별 소프트 포커스", "미니멀 기하 도형", "또렷한 윤곽", "화사하고 편안한 색감", "모던 타이포그래피"],
     "good": [
       "윤곽과 구조가 분명한 주인공: 건물, 의자, 꽃병, 홀로 선 나무",
       "형태가 간결한 자연: 해돋이, 수평선, 꽃 한 송이, 산",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر الألوان الزاهية",
-    "tagline": "يجرّد صورتك إلى هندسة مشرقة من الزجاج المصنفر، واضحة في مواضع وضبابية في أخرى.",
+    "name": "كتل لونية فاتحة صافية · تركيز ناعم جزئي · نافذة زجاج مصنفر",
+    "old_name": "دفتر الألوان الزاهية",
+    "open": "الألوان الثقيلة، مثل الخلفية السوداء والأخضر الداكن، يذوب معظمها في الصورة ويتحول إلى ضباب عاجي. وتبقى بعض الحواف واضحة تماماً بينما تنساب أخرى نحو الخارج فتغدو ألواناً فاتحة.",
+    "points": [
+      {
+        "title": "الحروف تعاكس الضباب",
+        "text": "في صورة الشاعر الذي يضع نظارة، يميل الرأس قليلاً مع نظرة نحو العدسة، وتطفو الكاميرا في الزاوية السفلية اليسرى. يذوب أسفل البدلة والكاميرا في الضباب، أما الكلمات المكتوبة بحجم كبير في الأعلى والتاريخ في العمود الأيمن فتأتي بخط رفيع مستقيم. هذه الكتابة الرفيعة الحادة ترسم الحدود من ثلاث جهات، فلا تبدو الصورة وكأنها خرجت عن التركيز حتى حين يعبر الضباب الخط العمودي.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "قوس دائري رفيع يعيد العين",
+        "text": "في صورة الزنبقة أمام البوابة المقوسة البنفسجية، تحوّلت الزهرة المرسومة بنقاط الهافتون إلى بتلات نصف شفافة بملمس الزجاج المصنفر. تتلاشى أطراف البتلات في الخلفية العاجية، بينما يحتفظ قلب الزهرة بلون بنفسجي داكن. يقع البصر أولاً على قلب الزهرة، ثم يمتد نحو الخارج مع ظلال البتلات، حتى يصطدم بقوس دائري رفيع فيلتف عائداً.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "يرد في الموجّه تعبير «مختلف بحسب المنطقة» ليضبط أين تبقى التفاصيل واضحة وأين تغيب في الضباب. لا تكتفِ بذكر الزجاج المصنفر وحده؛ حدّد أي جزء يحتفظ بحافة واضحة وأي جزء يتلاشى في الخلفية. ثم أضف قوساً دائرياً رفيعاً فتتماسك الكتل اللونية.",
+    "trick_prompt": "ملصق مقتصد على خلفية عاجية، يتحول فيه العنصر الرئيسي إلى كتل لونية نصف شفافة بملمس الزجاج المصنفر، تبقى بعض حوافها واضحة ويتلاشى الباقي في الخلفية بتركيز ناعم جزئي مختلف بحسب المنطقة؛ ارفع إضاءة الألوان ونقاءها، وأدخل خطوطاً مستقيمة رفيعة وأقواساً دائرية.",
+    "when": "الصور ذات الحدود الواضحة: لقطة مقربة لنبات أو زهرة على خلفية داكنة، أو ملصق قديم بألوان مشبعة، أو بورتريه نصفي لشخص يضع نظارة ويحمل غرضاً.",
+    "tagline": "يجرّد الصورة إلى أشكال هندسية مشرقة من الزجاج المصنفر، بعضها واضح وبعضها ضبابي.",
     "look": "يُختزل أوضح محيط وبنية ووضعية للعنصر إلى أشكال هندسية بسيطة ومساحات لونية مسطّحة وخطوط رفيعة، توضع في الوسط بتوازن، وتبقى واضحة الانتماء إلى الصورة. يبدو التصميم كله كطبقات من الزجاج المصنفر: مناطق تبقى حادة، وأخرى ضبابية ناعمة، وثالثة تتراكب بشفافية، دون تمويه متساوٍ على الكل، مع خط أفقي أو عمودي أو حلقة أحياناً لإضفاء النظام. تُؤخذ الألوان من الصورة ثم تُرفع إشراقاً وتُصفّى إلى أزرق صافٍ وفيروزي البحيرة وأخضر طري وأصفر ساطع ومرجاني وخوخي وليلكي، على أرضية بلون الكريم أو لون فاتح مع فراغ كثير. ويمكن إضافة عنوان إنجليزي قصير أو رقم أو سنة بحرف حديث متقشّف.",
-    "traits": ["ألواح زجاج مصنفر شفافة", "تمويه متفاوت حسب المنطقة", "هندسة بسيطة", "محيط واضح", "ألوان مشرقة مريحة", "طباعة حديثة"],
+    "traits": ["نوافذ نصف شفافة من الزجاج المصنفر", "تركيز ناعم جزئي مختلف بحسب المنطقة", "أشكال هندسية مختزلة", "حدود واضحة", "ألوان مشرقة مريحة للعين", "تنسيق طباعي حديث"],
     "good": [
       "عناصر ذات محيط وبنية واضحين: مبنى، كرسي، مزهرية، شجرة منفردة",
       "أشكال طبيعية بسيطة: شروق الشمس، أفق البحر، زهرة، جبل",

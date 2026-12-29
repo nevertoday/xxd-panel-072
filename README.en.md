@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 072｜Bright Color Journal
+# XXD Panel 072｜Clear Pastel Blocks · Selective Soft Focus · Frosted Window
 
 **Abstracts your photo into bright frosted-glass geometry, sharp in some places and hazy in others.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Heavy darks like black grounds and deep greens mostly melt into ivory mist here. Some edges stay crisp, while others soften outward into pale pastels.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Crisp type against the mist"><br><strong>Crisp type against the mist</strong><br>In the one with the poet in glasses, the person tilts their head to look into the lens, with a camera floating in the bottom-left corner. The lower part of the suit and the camera blur into mist, yet the lettering in the large title at the top and the date column on the right stays thin and upright. Crisp, fine type frames the layout on three sides. Even where the mist drifts past the vertical line, the picture never looks accidentally out of focus.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A thin arc loops the eye back"><br><strong>A thin arc loops the eye back</strong><br>In the lily with the purple arch, the halftone flower gives way to frosted, translucent petals. Their tips blur into the ivory ground, while the centre keeps its deep purple. Your eye lands on the centre first, drifts outward along the petal shadows, hits the thin circular arc, and loops right back in.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt leans on the phrase “region-specific” to separate sharp areas from hazy ones. When you write your own, don't just say frosted glass: spell out which parts keep crisp edges and which blur into the background with selective soft focus. Add a thin circular arc, and the colour blocks hold together.
+
+Copy this line:
+
+> Minimalist poster on an ivory background, the subject transformed into translucent frosted colour blocks. Keep crisp edges in selected areas, while the rest dissolves into the background with region-specific selective soft focus. Brightened, purified colours, crossed by fine straight lines and thin circular arcs.
+
+**When to use it:** Photos with clean outlines: close-ups of flowers or plants on dark grounds, deeply coloured vintage posters, or waist-up portraits of someone in glasses holding a prop.
+
+**Formerly:** Bright Color Journal<br>**Keywords:** Translucent frosted panes · Zoned blur · Minimal geometry · Clear outline · Bright soothing colour · Modern typography
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 072 prompt.
 
-- **What it looks like:** The subject's most recognisable outline, structure and pose are reduced to simple geometric shapes, flat colour blocks and fine lines, centred and balanced, and still clearly from the photo above. The whole design looks like several layers of frosted glass: some areas stay crisp, some are softly blurred and some overlap translucently, never one even blur, with an occasional horizontal or vertical line or ring adding order. Colours are taken from the photo, then brightened and cleared into clean blue, lake teal, fresh green, bright yellow, coral, peach and lilac on a cream or pale ground with lots of empty space. A short English title, number or year can be added in restrained modern type.
-- **Keywords:** Translucent frosted panes · Zoned blur · Minimal geometry · Clear outline · Bright soothing colour · Modern typography
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
